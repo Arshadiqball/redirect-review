@@ -1,0 +1,9 @@
+{
+  "schema": [
+    "app.example",
+    "auth.example"
+  ],
+  "used": [
+    "app.example"
+  ]
+}
